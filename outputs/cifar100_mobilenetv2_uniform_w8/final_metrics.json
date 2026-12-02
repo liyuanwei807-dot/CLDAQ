@@ -1,0 +1,9 @@
+{
+  "best_top1": 67.96,
+  "model_size_mb": 9.103494644165039,
+  "avg_weight_bit": 8.0,
+  "latency_ms": 30.430449499981478,
+  "peak_cuda_mem_mb": 151.349609375,
+  "device": "cuda",
+  "ablation": "uniform_w8"
+}

@@ -1,0 +1,34 @@
+{
+  "method": "theoretical_weight_storage",
+  "notes": "Conv/Linear weights at assigned bits; BN/bias FP32",
+  "rows": [
+    {
+      "name": "FP",
+      "quant_params": 11210432,
+      "avg_weight_bit": 32.0,
+      "weight_mb": 42.801,
+      "other_fp32_mb": 0.037
+    },
+    {
+      "name": "Uniform W8",
+      "quant_params": 11210432,
+      "avg_weight_bit": 8.0,
+      "weight_mb": 10.728,
+      "other_fp32_mb": 0.037
+    },
+    {
+      "name": "Uniform W4",
+      "quant_params": 11210432,
+      "avg_weight_bit": 4.0,
+      "weight_mb": 5.383,
+      "other_fp32_mb": 0.037
+    },
+    {
+      "name": "CLDAQ",
+      "quant_params": 11210432,
+      "avg_weight_bit": 5.007,
+      "weight_mb": 6.728,
+      "other_fp32_mb": 0.037
+    }
+  ]
+}

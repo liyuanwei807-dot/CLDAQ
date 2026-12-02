@@ -1,0 +1,44 @@
+experiment:
+  name: synthetic_resnet18_quick
+  seed: 42
+  output_dir: outputs/synthetic_resnet18_quick
+
+data:
+  dataset: synthetic
+  data_root: ./data
+  num_workers: 0
+  batch_size: 64
+
+model:
+  student: resnet18
+  teacher: resnet34
+  num_classes: 100
+  pretrained_teacher: false
+
+quant:
+  enable: true
+  bits_candidate: [4, 8]
+  default_bit: 8
+  avg_bit_budget: 5.0
+  observer: minmax
+
+distill:
+  temperature: 4.0
+  lambda_kd: 1.0
+  lambda_fd: 1.0
+  lambda_ce: 1.0
+  feedback_interval: 1
+
+train:
+  epochs: 2
+  lr: 0.05
+  momentum: 0.9
+  weight_decay: 5.0e-4
+  warmup_epochs: 0
+  label_smoothing: 0.0
+
+eval:
+  measure_latency: true
+  latency_warmup: 10
+  latency_iters: 50
+  device_override: null

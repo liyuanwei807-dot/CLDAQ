@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Datasets (CIFAR-100 is downloaded on first run)
+data/*
+!data/.gitkeep
+
+# Model weights and exported engines (too large for GitHub)
+*.pth
+*.pt
+*.onnx
+*.onnx.data
+*.engine
+*.trt
+
+# Logs / temp / editor junk
+*.log
+*.tmp
+*.bak
+*.bkp
+.$*
+
+# Local helper leftovers
+_tmp_*.py
+
+# Intermediate training dumps (keep final_metrics / history / figures)
+outputs/**/bit_config_ep*.json
+!outputs/**/bit_config_ep120.json
+outputs/onnx_export/
+outputs/onnx_int8/
+outputs/synthetic_resnet18_quick/
+outputs/ms_cache/
+
+# Local draft / progress notes (keep only RESULTS + figure captions)
+outputs/**/*.md
+!outputs/RESULTS.md
+!outputs/figures/**/*.md
+outputs/ort_int8_latency.json
+outputs/cpu_ort_latency.json
+
+# Author-local Word sync helpers (paths outside this repo)
+scripts/sync_mobilenet_to_word.py
+scripts/watch_mobilenet_baselines.py
+scripts/watch_and_run_baselines.py
+scripts/check_mobilenet_baselines.py
